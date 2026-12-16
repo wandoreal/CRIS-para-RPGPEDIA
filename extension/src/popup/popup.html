@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>CRIS → RPGpédia</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>CRIS <span aria-hidden="true">→</span> RPGpédia</h1>
+    <p class="sub">Ordem Paranormal</p>
+  </header>
+
+  <section id="status" class="status" role="status" aria-live="polite"></section>
+  <div id="busy-note" class="busy-note" role="alert" hidden>
+    Não feche esta janela nem clique fora dela até terminar. Se ela fechar, o resultado pode não ser conferido.
+  </div>
+
+  <!-- Página do CRIS -->
+  <section id="cris" hidden>
+    <h2>Exportar desta ficha</h2>
+    <p class="muted">Lê a ficha pública do C.R.I.S. e guarda na extensão.</p>
+    <button id="btn-export" class="primary">Exportar ficha</button>
+  </section>
+
+  <!-- Conta logada no CRIS: todas as fichas -->
+  <section id="mine" hidden>
+    <h2>Minhas fichas no CRIS</h2>
+    <div id="mine-info" class="card muted">Lendo a sua conta do CRIS…</div>
+    <div id="mine-tools" class="mine-tools" hidden>
+      <label id="mine-all-label"><input type="checkbox" id="mine-all" checked> Selecionar todas</label>
+      <button id="btn-mine-refresh" class="small" type="button">Atualizar</button>
+    </div>
+    <ul id="mine-list" class="mine-list"></ul>
+    <div id="mine-actions" class="row" hidden>
+      <button id="btn-mine-export" class="primary grow">Exportar selecionadas</button>
+    </div>
+    <div id="mine-actions-2" class="row mine-backup" hidden>
+      <button id="btn-mine-backup" class="grow">Baixar backup .json</button>
+    </div>
+    <p id="mine-note" class="muted hint" hidden>O backup guarda as fichas completas, com os dados de cada uma. Guarde o arquivo: o CRIS vai fechar.</p>
+  </section>
+
+  <!-- Ficha exportada guardada -->
+  <section id="stored">
+    <h2>Ficha do CRIS</h2>
+    <label id="library-pick" class="library-pick" hidden>
+      <span class="muted">Ficha a importar <span id="library-progress"></span></span>
+      <select id="library-select"></select>
+    </label>
+    <div id="stored-info" class="card muted">Nenhuma ficha exportada ainda.</div>
+    <form id="cris-link-form" class="row link-form" hidden>
+      <input id="cris-link" type="text" placeholder="Cole o link do agente no CRIS" aria-label="Link ou id do agente no CRIS" autocomplete="off" spellcheck="false">
+      <button id="btn-fetch" type="submit">Buscar</button>
+    </form>
+    <div class="row">
+      <button id="btn-download" disabled>Baixar .json</button>
+      <label class="button">Carregar .json<input id="file-input" type="file" accept="application/json,.json" hidden></label>
+      <button id="btn-remove" class="remove" disabled title="Tira esta ficha da extensão. Não mexe no CRIS nem na RPGpédia.">Remover</button>
+    </div>
+    <details id="library-manage" class="library-manage" hidden>
+      <summary>Gerenciar fichas guardadas (<span id="library-count">0</span>)</summary>
+      <p class="muted hint">Remove só da extensão: as fichas no CRIS, na RPGpédia e os backups .json não são afetados.
+        A marcação "já importada" continua valendo se a ficha for exportada de novo.</p>
+      <div class="row">
+        <button id="btn-remove-imported" class="small">Remover as já importadas</button>
+        <button id="btn-remove-all" class="small remove">Remover todas</button>
+      </div>
+    </details>
+  </section>
+
+  <!-- Criar fichas novas na RPGpédia (qualquer página da RPGpédia) -->
+  <details id="create" class="create-box" hidden>
+    <summary>Criar fichas novas na RPGpédia</summary>
+    <p class="muted hint">Cria uma ficha de Ordem Paranormal em branco na sua conta, do mesmo jeito que o botão do site,
+      abre essa ficha nesta aba e importa nela. Não mexe nas fichas que você já tem.</p>
+    <div id="create-options"></div>
+    <p id="create-options-summary" class="muted hint create-options">Opções (as mesmas de "Opções" abaixo):
+      <span id="create-options-text"></span></p>
+    <button id="btn-create-one" class="primary" disabled>Criar ficha nova</button>
+    <button id="btn-create-batch" class="batch" disabled>Criar para todas as não importadas (0)</button>
+    <ul id="create-results" class="create-results" hidden></ul>
+  </details>
+
+  <!-- Página da RPGpédia -->
+  <section id="rpg" hidden>
+    <h2>Importar nesta ficha</h2>
+    <div id="target-info" class="card muted">Lendo a ficha…</div>
+
+    <div id="last-import" class="card last-import" hidden></div>
+
+    <fieldset id="options">
+      <legend>Opções</legend>
+      <label class="list-mode"><input type="radio" name="listMode" value="replace" checked> Substituir habilidades, rituais, itens e ataques</label>
+      <label class="list-mode"><input type="radio" name="listMode" value="append"> Anexar às listas existentes</label>
+      <label><input type="checkbox" id="opt-unarmed" checked> Manter "Ataque Desarmado"</label>
+      <label><input type="checkbox" id="opt-totals" checked> Ajustar PV/SAN/PE/PD máximos para os do CRIS</label>
+      <label><input type="checkbox" id="opt-defense" checked> Ajustar esquiva/bloqueio para os do CRIS</label>
+      <label><input type="checkbox" id="opt-images" checked> Enviar imagens próprias (retrato, rituais e itens) para a RPGpédia</label>
+      <label><input type="checkbox" id="opt-descriptions"> Copiar descrições de habilidades, rituais e itens (podem conter texto oficial do livro)</label>
+    </fieldset>
+
+    <button id="btn-preview" class="primary" disabled>Pré-visualizar importação</button>
+    <p id="preview-hint" class="muted hint" hidden></p>
+
+    <div id="preview" hidden>
+      <h3>Prévia</h3>
+      <div id="preview-alert" class="alert" hidden></div>
+      <div id="preview-dup" class="dup-note" hidden></div>
+      <table id="preview-summary" class="diff">
+        <thead><tr><th></th><th>Atual</th><th></th><th>Depois</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <details id="removals-box" hidden open>
+        <summary>Será removido ou substituído (<span id="removals-count">0</span>)</summary>
+        <ul id="removals" class="removals"></ul>
+      </details>
+      <div id="notices" class="notices"></div>
+      <p class="muted">Um backup da ficha atual é salvo antes de gravar.</p>
+      <button id="btn-apply" class="danger">Importar e salvar</button>
+    </div>
+
+
+    <h3>Backups desta ficha</h3>
+    <ul id="backups" class="backups"><li class="muted">Nenhum backup.</li></ul>
+  </section>
+
+  <section id="other" hidden>
+    <p class="muted">Abra uma ficha de agente no C.R.I.S. (<span class="mono">crisordemparanormal.com/agente/…</span>) para exportar,
+      ou uma ficha de Ordem Paranormal sua na RPGpédia (<span class="mono">rpgpedia.com/ficha/ordem-paranormal/…</span>) para importar.
+      Em qualquer página da RPGpédia, logado, dá para criar fichas novas a partir das fichas guardadas.</p>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

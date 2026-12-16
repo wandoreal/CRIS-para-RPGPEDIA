@@ -1,0 +1,494 @@
+{
+ "resistencias": {},
+ "name": "Algo aqui",
+ "attributes": {
+  "int": 1,
+  "str": 1,
+  "dex": 1,
+  "con": 1,
+  "pre": 1
+ },
+ "private": false,
+ "skills": [
+  {
+   "loadPenalty": true,
+   "name": "Acrobacia",
+   "onlyTrained": false,
+   "trainingDegree": "0",
+   "otherBonus": 0,
+   "attribute": "AGI",
+   "bonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Acrobacia</strong>.</p>"
+  },
+  {
+   "bonus": 0,
+   "trainingDegree": "0",
+   "loadPenalty": false,
+   "onlyTrained": true,
+   "attribute": "PRE",
+   "name": "Adestramento",
+   "description": "<p>Texto fictício de teste: perícia <strong>Adestramento</strong>.</p>",
+   "otherBonus": 0
+  },
+  {
+   "bonus": 0,
+   "onlyTrained": true,
+   "loadPenalty": false,
+   "otherBonus": 0,
+   "trainingDegree": "0",
+   "attribute": "PRE",
+   "name": "Artes",
+   "description": "<p>Texto fictício de teste: perícia <strong>Artes</strong>.</p>"
+  },
+  {
+   "trainingDegree": "0",
+   "attribute": "FOR",
+   "name": "Atletismo",
+   "onlyTrained": false,
+   "loadPenalty": false,
+   "otherBonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Atletismo</strong>.</p>",
+   "bonus": 0
+  },
+  {
+   "onlyTrained": false,
+   "name": "Atualidades",
+   "loadPenalty": false,
+   "otherBonus": 0,
+   "bonus": 0,
+   "attribute": "INT",
+   "trainingDegree": "0",
+   "description": "<p>Texto fictício de teste: perícia <strong>Atualidades</strong>.</p>"
+  },
+  {
+   "loadPenalty": false,
+   "bonus": 5,
+   "onlyTrained": true,
+   "otherBonus": 0,
+   "name": "Ciências",
+   "attribute": "INT",
+   "description": "<p>Texto fictício de teste: perícia <strong>Ciências</strong>.</p>",
+   "trainingDegree": "5"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Crime</strong>.</p>",
+   "bonus": 0,
+   "trainingDegree": "0",
+   "otherBonus": 0,
+   "attribute": "AGI",
+   "loadPenalty": true,
+   "onlyTrained": true,
+   "name": "Crime"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Diplomacia</strong>.</p>",
+   "trainingDegree": "0",
+   "name": "Diplomacia",
+   "attribute": "PRE",
+   "bonus": 0,
+   "otherBonus": 0,
+   "onlyTrained": false,
+   "loadPenalty": false
+  },
+  {
+   "otherBonus": 0,
+   "attribute": "PRE",
+   "bonus": 0,
+   "loadPenalty": false,
+   "onlyTrained": false,
+   "description": "<p>Texto fictício de teste: perícia <strong>Enganação</strong>.</p>",
+   "trainingDegree": "0",
+   "name": "Enganação"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Fortitude</strong>.</p>",
+   "name": "Fortitude",
+   "bonus": 0,
+   "attribute": "VIG",
+   "otherBonus": 0,
+   "onlyTrained": false,
+   "loadPenalty": false,
+   "trainingDegree": "0"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Furtividade</strong>.</p>",
+   "trainingDegree": "0",
+   "attribute": "AGI",
+   "otherBonus": 0,
+   "bonus": 0,
+   "onlyTrained": false,
+   "loadPenalty": true,
+   "name": "Furtividade"
+  },
+  {
+   "onlyTrained": false,
+   "attribute": "AGI",
+   "loadPenalty": false,
+   "description": "<p>Texto fictício de teste: perícia <strong>Iniciativa</strong>.</p>",
+   "otherBonus": 0,
+   "bonus": 0,
+   "trainingDegree": "0",
+   "name": "Iniciativa"
+  },
+  {
+   "bonus": 0,
+   "trainingDegree": "0",
+   "loadPenalty": false,
+   "onlyTrained": false,
+   "attribute": "PRE",
+   "description": "<p>Texto fictício de teste: perícia <strong>Intimidação</strong>.</p>",
+   "name": "Intimidação",
+   "otherBonus": 0
+  },
+  {
+   "trainingDegree": "0",
+   "loadPenalty": false,
+   "name": "Intuição",
+   "onlyTrained": false,
+   "bonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Intuição</strong>.</p>",
+   "attribute": "PRE",
+   "otherBonus": 0
+  },
+  {
+   "loadPenalty": false,
+   "onlyTrained": false,
+   "otherBonus": 0,
+   "trainingDegree": "5",
+   "name": "Investigação",
+   "attribute": "INT",
+   "bonus": 5,
+   "description": "<p>Texto fictício de teste: perícia <strong>Investigação</strong>.</p>"
+  },
+  {
+   "trainingDegree": "0",
+   "bonus": 0,
+   "loadPenalty": false,
+   "onlyTrained": false,
+   "otherBonus": 0,
+   "name": "Luta",
+   "attribute": "FOR",
+   "description": "<p>Texto fictício de teste: perícia <strong>Luta</strong>.</p>"
+  },
+  {
+   "name": "Medicina",
+   "onlyTrained": false,
+   "trainingDegree": "0",
+   "loadPenalty": false,
+   "otherBonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Medicina</strong>.</p>",
+   "bonus": 0,
+   "attribute": "INT"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Ocultismo</strong>.</p>",
+   "name": "Ocultismo",
+   "attribute": "INT",
+   "otherBonus": 0,
+   "onlyTrained": true,
+   "bonus": 0,
+   "loadPenalty": false,
+   "trainingDegree": "0"
+  },
+  {
+   "otherBonus": 0,
+   "attribute": "PRE",
+   "description": "<p>Texto fictício de teste: perícia <strong>Percepção</strong>.</p>",
+   "onlyTrained": false,
+   "trainingDegree": "0",
+   "bonus": 0,
+   "name": "Percepção",
+   "loadPenalty": false
+  },
+  {
+   "name": "Pilotagem",
+   "onlyTrained": true,
+   "trainingDegree": "0",
+   "otherBonus": 0,
+   "loadPenalty": false,
+   "bonus": 0,
+   "attribute": "AGI",
+   "description": "<p>Texto fictício de teste: perícia <strong>Pilotagem</strong>.</p>"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Pontaria</strong>.</p>",
+   "name": "Pontaria",
+   "trainingDegree": "0",
+   "attribute": "AGI",
+   "bonus": 0,
+   "loadPenalty": false,
+   "otherBonus": 0,
+   "onlyTrained": false
+  },
+  {
+   "name": "Profissão",
+   "description": "<p>Texto fictício de teste: perícia <strong>Profissão</strong>.</p>",
+   "attribute": "INT",
+   "trainingDegree": "0",
+   "otherBonus": 0,
+   "bonus": 0,
+   "onlyTrained": true,
+   "loadPenalty": false
+  },
+  {
+   "bonus": 0,
+   "otherBonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Reflexos</strong>.</p>",
+   "loadPenalty": false,
+   "onlyTrained": false,
+   "attribute": "AGI",
+   "trainingDegree": "0",
+   "name": "Reflexos"
+  },
+  {
+   "onlyTrained": true,
+   "loadPenalty": false,
+   "attribute": "PRE",
+   "bonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Religião</strong>.</p>",
+   "name": "Religião",
+   "otherBonus": 0,
+   "trainingDegree": "0"
+  },
+  {
+   "otherBonus": 0,
+   "onlyTrained": false,
+   "trainingDegree": "0",
+   "attribute": "INT",
+   "loadPenalty": false,
+   "name": "Sobrevivência",
+   "bonus": 0,
+   "description": "<p>Texto fictício de teste: perícia <strong>Sobrevivência</strong>.</p>"
+  },
+  {
+   "loadPenalty": false,
+   "name": "Tática",
+   "onlyTrained": true,
+   "trainingDegree": "0",
+   "description": "<p>Texto fictício de teste: perícia <strong>Tática</strong>.</p>",
+   "bonus": 0,
+   "otherBonus": 0,
+   "attribute": "INT"
+  },
+  {
+   "bonus": 0,
+   "otherBonus": 0,
+   "attribute": "INT",
+   "description": "<p>Texto fictício de teste: perícia <strong>Tecnologia</strong>.</p>",
+   "trainingDegree": "0",
+   "onlyTrained": true,
+   "loadPenalty": false,
+   "name": "Tecnologia"
+  },
+  {
+   "description": "<p>Texto fictício de teste: perícia <strong>Vontade</strong>.</p>",
+   "name": "Vontade",
+   "attribute": "PRE",
+   "bonus": 0,
+   "trainingDegree": "0",
+   "loadPenalty": false,
+   "otherBonus": 0,
+   "onlyTrained": false
+  }
+ ],
+ "patent": "Recruta",
+ "block": 4,
+ "creditsLimit": "Baixo",
+ "skinDice": {
+  "color": "#7F1ECC",
+  "label": "Ametista",
+  "isSolid": true,
+  "img": "/img/skins/ametista-skin-dice-icon.webp"
+ },
+ "vulnerabilidades": [],
+ "uid": "cris-uid-1",
+ "deathMarks": [
+  false,
+  false,
+  false
+ ],
+ "movement": 9,
+ "powers": [
+  {
+   "id": "a0aa189a-4420-47c6-a20a-f810afdc0178",
+   "name": "Eclético",
+   "description": "<p>Texto fictício de teste: habilidade <strong>Eclético</strong>.</p>",
+   "hasAutomation": false
+  },
+  {
+   "hasAutomation": false,
+   "description": "<p>Texto fictício de teste: habilidade <strong>Perito (Fortitude, Reflexos)</strong>.</p>",
+   "name": "Perito (Fortitude, Reflexos)",
+   "id": "a0234709-1481-4170-aaf8-adf9ba314050"
+  },
+  {
+   "description": "<p>Texto fictício de teste: habilidade <strong>Saber é Poder</strong>.</p>",
+   "hasAutomation": false,
+   "name": "Saber é Poder",
+   "id": "a0c86ec5-d9e9-4ad3-88d1-f01cf27ab086"
+  }
+ ],
+ "protectionDefense": 0,
+ "deathMode": false,
+ "ritualsDc": 12,
+ "rituals": [
+  {
+   "name": "Alterar Destino",
+   "pictureFullPath": "/img/rituals/alterar-destino.webp",
+   "id": "36cbad9b-4f0a-479c-a209-14a61c29b4b5",
+   "duration": "instantânea",
+   "description": "<p>Texto fictício de teste: ritual <strong>Alterar Destino</strong>.</p>",
+   "target": "você",
+   "execution": "reação",
+   "pictureURL": "/img/rituals/alterar-destino.webp",
+   "range": "pessoal",
+   "circle": "4",
+   "element": "Energia"
+  },
+  {
+   "pictureFullPath": "/img/rituals/alterar-memoria.webp",
+   "name": "Alterar Memória",
+   "range": "toque",
+   "save": "Vontade anula",
+   "circle": "3",
+   "execution": "padrão",
+   "target": "1 pessoa",
+   "element": "Conhecimento",
+   "id": "e719d9a9-8a58-4217-afcf-8f854515e168",
+   "normalDice": "1d4",
+   "description": "<p>Texto fictício de teste: ritual <strong>Alterar Memória</strong>.</p>",
+   "duration": "instantânea",
+   "pictureURL": "/img/rituals/alterar-memoria.webp"
+  },
+  {
+   "element": "Morte",
+   "target": "você",
+   "pictureFullPath": "/img/rituals/arma-espiral.webp",
+   "pictureURL": "/img/rituals/arma-espiral.webp",
+   "description": "<p>Texto fictício de teste: ritual <strong>Arma Espiral</strong>.</p>",
+   "circle": "1",
+   "duration": "cena",
+   "range": "pessoal",
+   "name": "Arma Espiral",
+   "id": "69133e49-5b3b-455f-b19c-762284c2324a",
+   "execution": "movimento"
+  }
+ ],
+ "resistances": "",
+ "sheetPictureFullPath": "images/db359bd6-560a-4cf8-955f-02ffe5b2e235",
+ "evade": 11,
+ "maxLoad": 5,
+ "currentItemsLimit": {
+  "IV": 0,
+  "I": 1,
+  "II": 0,
+  "III": 0
+ },
+ "nexString": "0%",
+ "isNexLevelOn": false,
+ "className": "Especialista",
+ "itemsLimit": {
+  "IV": 0,
+  "I": 2,
+  "II": 0,
+  "III": 0
+ },
+ "currentSan": 16,
+ "statsClass": "Especialista",
+ "pdMarks": [
+  false,
+  false,
+  false
+ ],
+ "proficiencies": "Armas simples e proteções leves",
+ "madnessMode": false,
+ "maxPv": 17,
+ "backgroundName": "Acadêmico",
+ "imunidades": [],
+ "isPdOn": false,
+ "madnessMarks": [
+  false,
+  false,
+  false
+ ],
+ "maxSan": 16,
+ "canAnyoneEdit": false,
+ "prestigePoints": 0,
+ "id": "LHc41PevufXbrpbF9sMC",
+ "isSobrevivendoAoHorror": false,
+ "timestamp": "2026-07-06T17:53:37.517Z",
+ "inventory": [
+  {
+   "category": "I",
+   "damage": "1d12",
+   "type": "Corpo a Corpo",
+   "name": "Acha",
+   "damageType": "Corte",
+   "itemType": "weapon",
+   "criticalMult": 3,
+   "handling": "Duas Mãos",
+   "id": "dd01333f-8c7d-42c3-8513-fece02d1b8cc",
+   "criticalRange": 20,
+   "proficiencie": "Armas Táticas",
+   "description": "<p>Texto fictício de teste: item <strong>Acha</strong>.</p>",
+   "equipped": false,
+   "range": "-",
+   "slots": 2
+  },
+  {
+   "criticalRange": 20,
+   "damage": "1d6",
+   "name": "Arco",
+   "type": "Arma de Disparo",
+   "handling": "Duas Mãos",
+   "slots": 2,
+   "range": "Médio",
+   "equipped": false,
+   "damageType": "Perfuração",
+   "description": "<p>Texto fictício de teste: item <strong>Arco</strong>.</p>",
+   "criticalMult": 3,
+   "category": "0",
+   "ammunitionName": "Flechas",
+   "itemType": "weapon",
+   "proficiencie": "Armas Simples",
+   "id": "d2e46adb-de78-46bf-9903-3136aaa103bc"
+  }
+ ],
+ "currentProtection": "Leve",
+ "bonusDefense": 0,
+ "currentPv": 17,
+ "canDMEdit": true,
+ "campaignDocId": "",
+ "description": {
+  "personal": "sdfsdfsd",
+  "anotation": "Algo aqui",
+  "physical": "dsikfjsdiff",
+  "history": "sdfsdf",
+  "goal": "sdfsdf"
+ },
+ "peTurn": "1",
+ "maxPd": 9,
+ "maxPe": 4,
+ "attacks": [
+  {
+   "id": "7fd3588d-feb6-4c45-8097-39ff921d8e5d",
+   "criticalRange": 20,
+   "name": "Novo Ataque",
+   "range": "-",
+   "damageAttribute": "Força",
+   "criticalMult": 2,
+   "skillUsed": "Luta",
+   "damage": "1d4",
+   "extraDamage": "0",
+   "damageType": "Balístico",
+   "attackBonus": 0
+  }
+ ],
+ "sheetPictureURL": "https://firebasestorage.googleapis.com/v0/b/cris-ordem-paranormal.appspot.com/o/images%2Fdb359bd6-560a-4cf8-955f-02ffe5b2e235?alt=media&token=REDACTED",
+ "currentPd": 9,
+ "currentLoad": 4,
+ "currentPe": 9,
+ "player": "Eu",
+ "nex": "5%",
+ "pdMode": false
+}

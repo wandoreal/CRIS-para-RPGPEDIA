@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "CRIS → RPGpédia (Ordem Paranormal)",
+  "short_name": "CRIS→RPGpédia",
+  "version": "0.5.0",
+  "description": "Exporta uma ficha de agente do C.R.I.S. e importa numa ficha de Ordem Paranormal sua na RPGpédia.",
+  "action": {
+    "default_title": "CRIS → RPGpédia",
+    "default_popup": "src/popup/popup.html"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://crisordemparanormal.com/*",
+    "https://rpgpedia.com/*",
+    "https://firestore.googleapis.com/*",
+    "https://firebasestorage.googleapis.com/*"
+  ],
+  "minimum_chrome_version": "111"
+}

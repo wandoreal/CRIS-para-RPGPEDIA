@@ -1,0 +1,533 @@
+{
+ "id": "1rZC4ZKt2J3NYRpUpxCF",
+ "uid": "user-uid-1",
+ "kitId": "ordem-paranormal",
+ "campaignId": null,
+ "characterName": "Novo Agente",
+ "playerName": "",
+ "profilePictureURL": "/images/kits/shared/character-placeholder-3.webp",
+ "customization": {
+  "frame": "",
+  "banner": "",
+  "bannerPosition": 70,
+  "customColor": 0
+ },
+ "privacySettings": {
+  "allowUsersEdit": false,
+  "soundVolume": 100,
+  "showBackCard": false,
+  "privateSheet": false,
+  "soundOff": false
+ },
+ "isEditMode": false,
+ "isBannerEditingMode": false,
+ "rollsHistory": [],
+ "currentRoll": null,
+ "classe": "combatente",
+ "origem": "academico",
+ "trilha": "",
+ "atributos": {
+  "for": 1,
+  "agi": 1,
+  "int": 1,
+  "pre": 1,
+  "vig": 1
+ },
+ "level": 1,
+ "nexValue": 0,
+ "sobreviventeLevel": 1,
+ "patent": "semPatente",
+ "limitItems": {
+  "i": 0,
+  "ii": 0,
+  "iii": 0,
+  "iv": 0
+ },
+ "prestigio": 0,
+ "affinity": null,
+ "progression": {
+  "vidaBase": 20,
+  "vidaBaseAtributo": "vig",
+  "vidaPorNivel": 4,
+  "vidaPorPatente": 10,
+  "vidaPorNivelAtributo": "vig",
+  "vidaOutros": 0,
+  "sanidadeBase": 12,
+  "sanidadePorNivel": 3,
+  "sanidadeOutros": 0,
+  "esforcoBase": 2,
+  "esforcoBaseAtributo": "pre",
+  "esforcoPorNivel": 2,
+  "esforcoPorNivelAtributo": "pre",
+  "esforcoOutros": 0,
+  "determinacaoBase": 6,
+  "determinacaoBaseAtributo": "pre",
+  "determinacaoPorNivel": 3,
+  "determinacaoPorPatente": 4,
+  "determinacaoPorNivelAtributo": "pre",
+  "determinacaoOutros": 0
+ },
+ "stats": {
+  "isMorrendo": false,
+  "vidaAtual": 21,
+  "vidaTotal": 21,
+  "vidaTemporaria": 0,
+  "marcadoresDeMorte": [
+   false,
+   false,
+   false
+  ],
+  "isEnlouquecendo": false,
+  "sanidadeAtual": 12,
+  "sanidadeTotal": 12,
+  "sanidadeTemporaria": 0,
+  "marcadoresDeEnlouquecimento": [
+   false,
+   false,
+   false
+  ],
+  "esforcoAtual": 3,
+  "esforcoTotal": 3,
+  "esforcoTemporario": 0,
+  "determinacaoAtual": 7,
+  "determinacaoTotal": 7,
+  "determinacaoTemporaria": 0
+ },
+ "condicoes": [],
+ "pericias": [
+  {
+   "id": "acrobacia",
+   "name": "Acrobacia",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "adestramento",
+   "name": "Adestramento",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "artes",
+   "name": "Artes",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "atletismo",
+   "name": "Atletismo",
+   "trainingLevel": 0,
+   "atributo": "for",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "atualidades",
+   "name": "Atualidades",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "ciencias",
+   "name": "Ciências",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "crime",
+   "name": "Crime",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "diplomacia",
+   "name": "Diplomacia",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "enganacao",
+   "name": "Enganação",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "fortitude",
+   "name": "Fortitude",
+   "trainingLevel": 0,
+   "atributo": "vig",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "furtividade",
+   "name": "Furtividade",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "iniciativa",
+   "name": "Iniciativa",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "intimidacao",
+   "name": "Intimidação",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "intuicao",
+   "name": "Intuição",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "investigacao",
+   "name": "Investigação",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "luta",
+   "name": "Luta",
+   "trainingLevel": 0,
+   "atributo": "for",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "medicina",
+   "name": "Medicina",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "ocultismo",
+   "name": "Ocultismo",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "percepcao",
+   "name": "Percepção",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "pilotagem",
+   "name": "Pilotagem",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "pontaria",
+   "name": "Pontaria",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "profissao",
+   "name": "Profissão",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "reflexos",
+   "name": "Reflexos",
+   "trainingLevel": 0,
+   "atributo": "agi",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "religiao",
+   "name": "Religião",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "sobrevivencia",
+   "name": "Sobrevivência",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "tatica",
+   "name": "Tática",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "tecnologia",
+   "name": "Tecnologia",
+   "trainingLevel": 0,
+   "atributo": "int",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  },
+  {
+   "id": "vontade",
+   "name": "Vontade",
+   "trainingLevel": 0,
+   "atributo": "pre",
+   "bonus": "",
+   "description": "(descrição)",
+   "hide": false
+  }
+ ],
+ "combatStats": {
+  "defesaTotal": 99,
+  "defesaEquipamentos": 0,
+  "defesaBonus": 0,
+  "bloqueio": 0,
+  "esquiva": 0,
+  "protecao": "",
+  "resistencia": "",
+  "peTurnoAtual": 1,
+  "peTurnoTotal": 1,
+  "deslocamento": "9m (6q)"
+ },
+ "modificadorDePericias": {
+  "dadoBonus": 0,
+  "valorBonus": "0",
+  "macros": []
+ },
+ "modificadorDeAtaque": {
+  "dadoBonus": 0,
+  "valorBonus": "",
+  "margemCritico": 0,
+  "multiplicadorCritico": 0,
+  "macros": []
+ },
+ "modificadorDeDano": {
+  "danoBonus": "",
+  "tipoDano": "",
+  "macros": []
+ },
+ "ataques": [
+  {
+   "id": "739fc874-342e-480d-8f2c-4ed8012d491b",
+   "tipo": "Corpo a Corpo",
+   "tipoDeArma": "Corpo a Corpo",
+   "empunhadura": "Leve",
+   "alcance": "",
+   "municao": "",
+   "description": "",
+   "modifiers": [],
+   "ataques": [],
+   "icon": "/images/kits/ordem-paranormal/inventory/op-icon-ataque-desarmado.png",
+   "ataquePrincipal": {
+    "id": "5fde8d15-a294-42b3-aed6-d1667c7d31c4",
+    "name": "Ataque Desarmado",
+    "pericia": "luta",
+    "atributoAtaque": "for",
+    "atributoDano": "for",
+    "dadoBonusAtaque": 0,
+    "margem": 1,
+    "multiplicador": 2,
+    "danos": [
+     {
+      "id": "36cd1eb9-374f-46f8-ab95-5ad479ee2c9c",
+      "tipoDano": "Impacto",
+      "dano": "1d3"
+     }
+    ]
+   }
+  }
+ ],
+ "rituais": [],
+ "dt": {
+  "base": 10,
+  "atributo": "pre"
+ },
+ "habilidades": [
+  {
+   "id": "135d3747-9b58-4743-9ec6-1aecbad8f872",
+   "name": "Ataque Especial",
+   "description": "(descrição)"
+  }
+ ],
+ "inventario": [],
+ "cargaExtra": 0,
+ "proficiencias": "Armas simples, armas táticas e proteções leves.",
+ "rules": {
+  "ammunitionCount": false,
+  "nexAndXp": false,
+  "patentsEvolution": false,
+  "withoutSanity": false
+ },
+ "about": {
+  "aparencia": "",
+  "personalidade": "",
+  "historico": "",
+  "objetivo": ""
+ },
+ "options": {
+  "featuredElement": null,
+  "animatedBackground": true,
+  "customStatBar": {
+   "enable": false,
+   "name": "Barra adicional",
+   "atual": 10,
+   "total": 10
+  }
+ },
+ "dismissedPopups": [],
+ "investigation": [
+  {
+   "id": "pessoal",
+   "title": "Pessoal",
+   "readonlyTitles": true,
+   "fields": [
+    {
+     "id": "aparencia",
+     "title": "Aparência",
+     "content": "",
+     "column": 0
+    },
+    {
+     "id": "personalidade",
+     "title": "Personalidade",
+     "content": "",
+     "column": 1
+    },
+    {
+     "id": "objetivo",
+     "title": "Objetivo",
+     "content": "",
+     "column": 1
+    },
+    {
+     "id": "historico",
+     "title": "Histórico",
+     "content": "",
+     "column": 2
+    }
+   ]
+  },
+  {
+   "id": "a41b3eea-e0b2-42dc-b34f-386e33b3204d",
+   "title": "Investigação",
+   "fields": [
+    {
+     "id": "cb509c0e",
+     "title": "Título/identificador",
+     "content": "",
+     "column": 0,
+     "lines": 2,
+     "inverted": true
+    },
+    {
+     "id": "46f92919",
+     "title": "Objetivo",
+     "content": "",
+     "column": 0,
+     "lines": 5
+    },
+    {
+     "id": "0ec00161",
+     "title": "Resumo",
+     "content": "",
+     "column": 0
+    },
+    {
+     "id": "3e84c245",
+     "title": "Perguntas",
+     "content": "",
+     "column": 1
+    },
+    {
+     "id": "43f1caff",
+     "title": "Pistas",
+     "content": "",
+     "column": 2
+    }
+   ]
+  }
+ ],
+ "createdAt": {
+  "seconds": 1797029317,
+  "nanoseconds": 464000000
+ },
+ "updatedAt": {
+  "seconds": 1797029317,
+  "nanoseconds": 464000000
+ },
+ "lastUsedAt": {
+  "seconds": 1797029880,
+  "nanoseconds": 803000000
+ }
+}

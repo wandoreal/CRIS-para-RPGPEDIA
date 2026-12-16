@@ -1,0 +1,11 @@
+{
+  "name": "cris-to-rpgpedia",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Extensão Chrome (MV3) que importa fichas de Ordem Paranormal do C.R.I.S. na RPGpédia",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  }
+}
