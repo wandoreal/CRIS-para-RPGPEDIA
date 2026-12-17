@@ -14,7 +14,7 @@ ataques, textos do personagem e retrato. Antes de gravar, mostra uma prévia e s
 
 Você precisa do Google Chrome 111 ou mais recente, num computador.
 
-1. Na página deste repositório no GitHub, clique em **Code** → **Download ZIP**.
+1. Na página deste repositório no GitHub, clique em **Code** (botão verde, na parte de cima) → **Download ZIP**.
 2. Extraia o arquivo ZIP.
 3. Deixe a pasta extraída num lugar fixo, como Documentos. O Chrome usa os arquivos dali: se você apagar ou mover a
    pasta, a extensão para de funcionar.
@@ -34,7 +34,7 @@ extensão em `chrome://extensions`. Não remova a extensão: isso apaga as ficha
 
 ## 3. Usar
 
-São duas etapas: exportar do CRIS e importar na RPGpédia. Entre na sua conta nos dois sites antes de começar.
+São duas etapas: exportar do CRIS e importar na RPGpédia. **ENTRE NA SUA CONTA NOS 2 SITES ANTES DE COMEÇAR**.
 
 ### Etapa 1: exportar do CRIS
 
